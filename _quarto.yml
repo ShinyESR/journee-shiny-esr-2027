@@ -1,0 +1,47 @@
+# Les valeurs de la journée (date, hôtel, places…) sont centralisées
+# dans _variables.yml et injectées dans les pages via {{< var nom >}}.
+
+project:
+  title: "Shiny::ESR 2027"
+  type: website
+  output-dir: public
+  resources: images
+  # Les ateliers ne sont pas encore décidés : on n'inclut que les pages racine.
+  render:
+    - "*.qmd"
+    - "!ateliers/"
+
+website:
+  navbar:
+    logo: images/logo_shiny-esr.png
+    left:
+      - href: index.qmd
+        text: Accueil
+        icon: house-door-fill
+      - href: programme.qmd
+        text: Programme
+        icon: calendar-range
+      - href: ateliers.qmd
+        text: Ateliers
+        icon: tools
+      - href: posters.qmd
+        icon: easel
+        text: Posters
+
+  page-footer:
+    left: "Journée Shiny::ESR 2027 — [Réseau Shiny::ESR](https://reseau-shiny-esr.fr/)"
+
+# Options du format HTML (anciennement fournies par l'extension inrae,
+# aujourd'hui dissoute dans ce projet).
+# html-inrae.css (base INRAE) se charge AVANT styles.css (thème rouge Shiny::ESR),
+# qui le surcharge donc partout.
+format:
+  html:
+    theme: lumen
+    code-overflow: wrap
+    toc-title: "Sommaire"
+    highlight-style: github
+    number-sections: false
+    css:
+      - html-inrae.css
+      - styles.css

@@ -1,0 +1,44 @@
+---
+title: Journée Shiny::ESR 2027
+subtitle: "{{< var jour >}} {{< var date >}}, {{< var heures >}} · Hôtel {{< var hotel >}}, {{< var ville >}}"
+---
+
+![](images/banner_shiny-esr.png)
+
+
+Le [Réseau Shiny::ESR]({{< var lien_reseau >}}) organise sa **première journée** le {{< var date >}} à {{< var ville >}}, en amont des [Rencontres R 2027]({{< var lien_rencontres_r >}}) ({{< var rencontres_r >}}).
+
+L'objectif de cette journée est de fédérer la communauté Shiny (R et Python) au sein des établissements d'enseignement supérieur et de recherche (ESR), et de partager les expériences et les pratiques autour de cet outil.
+
+::: {.text-center}
+**[Je m'inscris à la journée Shiny::ESR]({{< var lien_inscription >}}){.btn .btn-primary role="button"}**
+:::
+
+## Informations pratiques
+
+> - 📅 {{< var jour >}} **{{< var date >}}**, de {{< var heures >}}
+> - 📍 Hôtel {{< var hotel >}}, **{{< var ville >}}**
+> - 👥 **{{< var n_places >}} places** (inscription obligatoire)
+> - 🍽️ Journée **gratuite**, buffet végétarien inclus
+> - 🚆 Déplacements à la charge des participants
+
+
+La journée est gratuite, mais le nombre de places étant limité, l'inscription est obligatoire.   
+En cas de désistement, merci de prévenir le comité d'organisation au plus tôt afin de laisser votre place à une autre personne.
+
+
+La journée se tiendra à l'[hôtel {{< var hotel >}} à {{< var ville >}}](https://www.radissonhotels.com/fr-fr/hotels/radisson-blu-montpellier), {{< var adresse >}}, à environ 15-20 minutes à pied de la gare Saint-Roch si vous arrivez en train.
+
+```{r}
+#| echo: false
+library(leaflet)
+leaflet() |>
+  addTiles() |>
+  addMarkers(
+    lat = 43.61281628218584,
+    lng = 3.884022946799183,
+    popup = "Journée Shiny::ESR"
+  )
+```
+
+

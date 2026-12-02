@@ -1,0 +1,16 @@
+---
+title: "Programme"
+---
+
+> **Le programme détaillé (intervenants, ateliers) est en cours de construction.** Les indications ci-dessous sont données à titre indicatif et seront confirmées prochainement.
+
+La journée se tiendra le **{{< var jour >}} {{< var date >}}, de {{< var heures >}}, à l'hôtel {{< var hotel >}} à {{< var ville >}}**.
+
+- **Matinée** : Présentations et échanges
+- **Déjeuner** : Buffet végétarien
+- **Après-midi** : Ateliers pratiques, accessibles à tous les niveaux
+
+## Thématiques envisagées
+
+- Solutions de déploiement et d'hébergement des applications Shiny
+- *Autres thématiques à venir*

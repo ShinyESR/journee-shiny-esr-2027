@@ -1,0 +1,275 @@
+/* apply grayscale and transition to footer images */
+.footer-container img {
+  filter: grayscale(20%);
+  transition: filter 0.3s ease;
+}
+
+/* remove grayscale filter on hover */
+.footer-container img:hover {
+  filter: grayscale(0%);
+}
+
+/* fix navbar logo dimensions and alignment */
+.navbar-brand img {
+  max-height: 50px !important;
+  width: auto;
+  margin-top: -5px; 
+  margin-bottom: -5px;
+}
+
+/* change navbar brand title color */
+.navbar-brand {
+  color: #EE6055 !important;
+}
+
+/* set minimum height for the navigation bar */
+.navbar {
+  min-height: 60px;
+}
+
+/* style figure containers with borders and shadows */
+.quarto-figure {
+  margin-top: 2em;
+  margin-bottom: 2em;
+  border: 1px solid #eee;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* add drop shadow and transition to side-header images */
+.margin-header img {
+  filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.1)); 
+  transition: transform 0.3s ease;
+}
+
+/* scale side-header image on hover */
+.margin-header img:hover {
+  transform: scale(1.05); 
+}
+
+/* active / hover / open : texte blanc en gras (navbar rouge) */
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+/* change menu link color on hover */
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* maintain parent menu color when dropdown is open */
+.navbar-nav .nav-link.show {
+  color: #ffffff !important;
+}
+
+/* style active dropdown items with background color */
+.dropdown-item.active, .dropdown-item:active {
+  background-color: #EE6055 !important;
+  color: white !important;
+}
+
+/* style dropdown items with dark background and white text on hover */
+.dropdown-item:hover {
+  background-color: #292F36 !important;
+  color: #EE6055 !important;
+}
+
+/* change color of table of contents links on hover */
+#TOC .nav-link:hover {
+  color: #EE6055 !important;
+}
+
+/* set color and left border for the active table of contents link */
+#TOC .nav-link.active {
+  color: #EE6055 !important;
+  border-left-color: #EE6055 !important;
+}
+
+/* set hyperlink color in page content */
+a {
+  color: #EE6055;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* change hyperlink appearance on hover */
+a:hover {
+  color: #d14d44;
+  text-decoration: underline;
+}
+
+/* set left border color for tip callouts */
+.callout-tip.callout-style-default {
+  border-left-color: #EE6055 !important;
+}
+
+/* set header background color for tip callouts */
+.callout-tip .callout-header {
+  background-color: rgba(238, 96, 85, 0.1) !important;
+}
+
+/* set icon and title color for tip callouts */
+.callout-tip .callout-icon::before, 
+.callout-tip .callout-title {
+  color: #EE6055 !important;
+}
+
+/* recolor the tip icon lines using a filter */
+.callout-tip .callout-icon {
+  filter: invert(53%) sepia(76%) saturate(2338%) hue-rotate(319deg) brightness(97%) contrast(95%) !important;
+  background-color: transparent !important;
+}
+
+/* ===== Shiny::ESR — palette rouge & noire (surcharge du thème INRAE) =====
+   Ce fichier se charge après html-inrae.css, ces règles priment donc. */
+:root {
+  --shiny-red: #EE6055;
+  --shiny-black: #1A1A1A;
+}
+
+/* Titres et numérotation en rouge */
+h1, h2, h3, h4, h5 {
+  color: var(--shiny-red) !important;
+}
+.header-section-number {
+  color: var(--shiny-red) !important;
+}
+
+/* Navbar : fond rouge, texte blanc (thème Shiny::ESR) */
+.navbar {
+  background-color: var(--shiny-red) !important;
+  border-bottom: none !important;
+}
+.navbar .navbar-brand {
+  color: #ffffff !important;
+}
+.navbar .navbar-brand:hover {
+  color: #ffffff !important;
+}
+.navbar .nav-link {
+  color: #ffffff !important;
+}
+/* Surbrillance des menus sur TOUTE la hauteur de la barre.
+   Un fond direct sur .nav-link ne couvre que le bloc du lien (plus court que la barre).
+   On le porte donc sur un ::before étendu au-delà du lien, rogné à la hauteur exacte de la
+   barre par `overflow: hidden` (desktop, pour ne pas rogner le menu mobile replié).
+   Le fond du lien lui-même est forcé à transparent (l'extension INRAE met un #199ada1e). */
+.navbar .nav-link {
+  position: relative;
+  z-index: 1;
+  background-color: transparent !important;
+}
+.navbar .nav-link.active {
+  font-weight: bold;
+}
+@media (min-width: 992px) {
+  .navbar {
+    overflow: hidden; /* rogne le ::before à la hauteur exacte de la barre */
+  }
+  .navbar .nav-link::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    left: 0;
+    right: 0;
+    top: -50px;
+    bottom: -50px;
+    background-color: transparent;
+    transition: background-color 0.15s ease;
+  }
+  .navbar .nav-link:hover::before {
+    background-color: rgba(0, 0, 0, 0.15);
+  }
+  .navbar .nav-link.active::before {
+    background-color: rgba(0, 0, 0, 0.18);
+  }
+}
+
+/* Barre de navigation secondaire (sous-menu, si présente) : rouge */
+#quarto-secondary-nav {
+  background-color: var(--shiny-red) !important;
+}
+
+/* Liens du contenu en rouge */
+a {
+  color: var(--shiny-red) !important;
+}
+a:hover {
+  color: #d14d44 !important;
+}
+a.anchor-section::before {
+  color: var(--shiny-red) !important;
+}
+
+/* Sidebar (mode livre, au cas où) : rouge */
+#quarto-sidebar,
+#quarto-content .sidebar-navigation {
+  background-color: var(--shiny-red) !important;
+}
+
+/* Boutons : rouge Shiny au lieu du bleu Bootstrap */
+:root {
+  --bs-primary: var(--shiny-red);
+  --bs-primary-rgb: 238, 96, 85;
+}
+.btn-primary {
+  --bs-btn-bg: var(--shiny-red) !important;
+  --bs-btn-border-color: var(--shiny-red) !important;
+  --bs-btn-hover-bg: #d14d44 !important;
+  --bs-btn-hover-border-color: #d14d44 !important;
+  --bs-btn-active-bg: #c2453c !important;
+  --bs-btn-active-border-color: #c2453c !important;
+  --bs-btn-disabled-bg: var(--shiny-red) !important;
+  --bs-btn-disabled-border-color: var(--shiny-red) !important;
+  --bs-btn-focus-bg: #d14d44 !important;
+  --bs-btn-focus-border-color: #c2453c !important;
+  --bs-btn-focus-shadow-rgb: 238, 96, 85;
+}
+/* Forçage explicite : supprime le cadre/retour au survol/focus encore bleu */
+.btn-primary,
+.btn-primary:link,
+.btn-primary:visited {
+  background-color: var(--shiny-red) !important;
+  border-color: var(--shiny-red) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #c2453c !important;
+  border-color: #c2453c !important;
+  color: #fff !important;
+  box-shadow: 0 0 0 0.25rem rgba(238, 96, 85, 0.45) !important;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--shiny-red) !important;
+  --bs-btn-border-color: var(--shiny-red) !important;
+  --bs-btn-hover-bg: var(--shiny-red) !important;
+  --bs-btn-hover-border-color: var(--shiny-red) !important;
+  --bs-btn-hover-color: #fff !important;
+  --bs-btn-active-bg: #c2453c !important;
+  --bs-btn-active-border-color: #c2453c !important;
+  --bs-btn-active-color: #fff !important;
+}
+
+/* Fond de page : teinte neutre chaleureuse (thème Shiny::ESR) */
+body {
+  background-color: #f4f3f2 !important;
+}
+
+/* Texte des boutons : évite le rouge sur rouge (le bouton est un <a>) */
+a.btn-primary, a.btn-primary:hover, a.btn-primary:focus {
+  color: #ffffff !important;
+}
+a.btn-outline-dark, a.btn-outline-dark:focus {
+  color: var(--shiny-black) !important;
+  border-color: var(--shiny-black) !important;
+}
+a.btn-outline-dark:hover {
+  color: #ffffff !important;
+  background-color: var(--shiny-black) !important;
+  border-color: var(--shiny-black) !important;
+}

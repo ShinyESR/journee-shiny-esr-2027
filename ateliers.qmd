@@ -1,0 +1,14 @@
+---
+title: "Ateliers"
+---
+
+> **Les ateliers sont en cours d'élaboration.** 
+
+
+Les thèmes et descriptions des autres ateliers seront publiés ici dès qu'ils seront arrêtés.   
+**Si vous souhaitez proposer et/ou animer un atelier, indiquez-le lors de votre inscription ou contactez-nous via [shiny-esr-animation@groupes.renater.fr](shiny-esr-animation@groupes.renater.fr)**
+
+## Thématiques envisagées
+
+- shinylive : Déployer des applications Shiny directement dans le navigateur web
+- *Autres ateliers à venir*

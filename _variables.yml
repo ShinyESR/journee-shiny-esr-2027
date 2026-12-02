@@ -1,0 +1,15 @@
+# Variables de la journée
+# Utilisées dans les pages via le shortcode {{< var nom >}}
+# Modifier ici uniquement : tout le site suit
+nom_journee: "Première journée Shiny::ESR"
+date: "15 juin 2027"
+jour: "Mardi"
+heures: "10 h à 18 h"
+hotel: "Radisson"
+ville: "Montpellier"
+adresse: "190 rue d'Argencourt"
+n_places: "60"
+rencontres_r: "16-18 juin 2027"
+lien_rencontres_r: "https://www.rencontresr.fr/posts/RR2027/"
+lien_inscription: "https://grist.numerique.gouv.fr/o/docs/forms/a6jVnqoSc74oWNti5d3cG6/55"
+lien_reseau: "https://reseau-shiny-esr.fr/"
