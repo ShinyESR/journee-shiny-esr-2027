@@ -21,7 +21,7 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Install R and leaflet
-        uses: r-lib/actions/setup-r-dependencies@v3
+        uses: r-lib/actions/setup-r-dependencies@v2
         with:
           use-public-rspm: true
           cache-version: "1"
