@@ -20,12 +20,12 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
-          tools: [ R ]
+          tools: "R"
 
       - name: Render Quarto project
         uses: quarto-dev/quarto-actions/render@v2
         with:
-          install: [ leaflet ]
+          install: "leaflet"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
