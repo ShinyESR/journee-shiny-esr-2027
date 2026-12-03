@@ -12,6 +12,8 @@ project:
     - "!ateliers/"
 
 website:
+  site-url: 'https://shinyesr.github.io/journee-shiny-esr-2027/'
+  site-path: '/'
   navbar:
     logo: images/logo_shiny-esr.png
     left:
