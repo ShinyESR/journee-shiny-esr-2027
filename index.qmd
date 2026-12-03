@@ -32,11 +32,20 @@ La journée se tiendra à l'[hôtel {{< var hotel >}} à {{< var ville >}}](http
 ```{r}
 #| echo: false
 library(leaflet)
+
+logo_icon <- makeIcon(
+  iconUrl = "images/marker_shiny-esr.svg",
+  iconWidth = 40, iconHeight = 40,
+  iconAnchorX = 20, iconAnchorY = 40,   # centre en bas de l'icône
+  popupAnchorX = 0, popupAnchorY = -40  # place le popup juste au-dessus de l'icône
+)
+
 leaflet() |>
   addTiles() |>
   addMarkers(
-    lat = 43.61281628218584,
-    lng = 3.884022946799183,
+    lat = 43.61280,
+    lng =  3.88415,
+    icon = logo_icon,
     popup = "Journée Shiny::ESR"
   )
 ```
