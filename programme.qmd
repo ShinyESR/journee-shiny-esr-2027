@@ -12,5 +12,5 @@ La journée se tiendra le **{{< var jour >}} {{< var date >}}, de {{< var heures
 
 ## Thématiques envisagées
 
-- Solutions de déploiement et d'hébergement des applications Shiny
+- Solutions de déploiement et d’hébergement des applications Shiny dans l'ESR
 - *Autres thématiques à venir*
