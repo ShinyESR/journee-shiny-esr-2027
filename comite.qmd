@@ -1,0 +1,35 @@
+---
+title: Comité
+---
+
+La journée est organisée par le [Réseau Shiny::ESR]({{< var lien_reseau >}})
+
+## Comité d'organisation
+
+::: {.columns}
+::: {.column}
+**Olivier Delaigue**  
+INRAE, UR HYCAR
+
+**Jean-Christophe Helbling**  
+INRAE, UMR NutriNeuro
+
+**Élise Maigné**  
+INRAE, UR MIAT
+:::
+::: {.column}
+**Cédric Midoux**  
+INRAE, UR PROSE & UR MaIAGE
+
+**Jean-François Rey**  
+INRAE, UR BioSP
+
+**Aymeric Stamm**  
+CNRS, Laboratoire de mathématiques Jean Leray
+
+**François Tilmant**  
+INRAE, UR HYCAR
+:::
+:::
+
+**Contact : [shiny-esr-animation@groupes.renater.fr](shiny-esr-animation@groupes.renater.fr)**

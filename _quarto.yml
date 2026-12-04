@@ -29,6 +29,9 @@ website:
       - href: posters.qmd
         icon: easel
         text: Posters
+      - href: comite.qmd
+        text: Comité
+        icon: people-fill
 
   page-footer:
     left: "Journée Shiny::ESR 2027 — [Réseau Shiny::ESR](https://reseau-shiny-esr.fr/)"
