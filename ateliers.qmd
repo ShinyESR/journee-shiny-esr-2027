@@ -6,7 +6,7 @@ title: "Ateliers"
 
 
 Les thèmes et descriptions des autres ateliers seront publiés ici dès qu'ils seront arrêtés.   
-**Si vous souhaitez proposer et/ou animer un atelier, indiquez-le lors de votre inscription ou contactez-nous via [shiny-esr-animation@groupes.renater.fr](shiny-esr-animation@groupes.renater.fr)**
+**Si vous souhaitez proposer et/ou animer un atelier, indiquez-le lors de votre inscription ou contactez-nous via [{{< var email_reseau >}}](mailto:{{< var email_reseau >}})**
 
 ## Thématiques envisagées
 

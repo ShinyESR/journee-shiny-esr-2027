@@ -32,4 +32,4 @@ INRAE, UR HYCAR
 :::
 :::
 
-**Contact : [shiny-esr-animation@groupes.renater.fr](shiny-esr-animation@groupes.renater.fr)**
+**Contact : [{{< var email_reseau >}}](mailto:{{< var email_reseau >}})**

@@ -4,4 +4,4 @@ title: Posters
 
 > **Les posters ne sont pas encore disponibles**. Les posters et leurs liens seront mis en ligne sur cette page à l'issue de la journée.
 
-**Si vous souhaitez présenter un poster, indiquez-le lors de votre inscription ou contactez-nous via [shiny-esr-animation@groupes.renater.fr](shiny-esr-animation@groupes.renater.fr)**
+**Si vous souhaitez présenter un poster, indiquez-le lors de votre inscription ou contactez-nous via [{{< var email_reseau >}}](mailto:{{< var email_reseau >}})**
